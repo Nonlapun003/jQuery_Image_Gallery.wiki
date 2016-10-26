@@ -79,7 +79,7 @@ Galleria must be initialized after your have loaded the JavaScript files. The co
 
 *Example Screen*
 
-!https://www.img.in.th/images/a6d8f9c7e47ce485a2ae91b032a89638.png!
+!https://www.img.in.th/images/f4fd8de3d48a0cc71057ef032d47989e.png!
 
 "You can Click here to go to Galleria Example":http://web.simmons.edu/~grovesd/comm244/notes/week13/galleria/galleria-demo.html
 
