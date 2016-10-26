@@ -13,6 +13,7 @@
 5) Notice. you should copy 'data' folder with images and thumbnails and 'engine' folder with .css and .js files into the same folder with your own webpage.
 
 *How to Use*
+
 *Part 1 - Adding folders with images or images to website album.*
 
 From the Images menu, select Add images.... Browse to the location of the folder you'd like to add and select the images. You can also use Add images from folder..., Add images from Flickr..., Add images from Photobucket... and Add images from Picasa... options.
@@ -25,7 +26,7 @@ If you have included the images that you do not wish to be in the website photo 
 You can also use your Vista Photo Gallery projects (.vgal) in Visual LightBox.
 !http://www.visuallightbox.com/images/help.images/add-images-to-gallery.jpg!
 
-Part 2 - Adding caption.
+*Part 2 - Adding caption.*
 
 When you select an image you'll see the various information about it, such as:
 
@@ -80,5 +81,7 @@ Visual LightBox generates a special code. You can paste it in any place on your 
     * Open the generated index.html file in any text editor.
     * Copy code for Visual LightBox from the HEAD and BODY tags and paste it on your page in the HEAD tag and in the place where you want to have a gallery (inside the BODY tag).
 "Video Tutorials":https://www.youtube.com/watch?feature=player_embedded&v=WfautZL2yKc
+
+
 
 
