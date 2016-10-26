@@ -65,3 +65,7 @@ Here's an example of a photo gallery of some paintings:
 * * * * * * * Initialize Galleria
 
 Galleria must be initialized after your have loaded the JavaScript files. The code below loads the classic Galleria theme and then runs Galleria.
+
+*Example Screen*
+!https://www.img.in.th/images/a6d8f9c7e47ce485a2ae91b032a89638.png!
+"You can Click here to go to Galleria Example":http://web.simmons.edu/~grovesd/comm244/notes/week13/galleria/galleria-demo.html
