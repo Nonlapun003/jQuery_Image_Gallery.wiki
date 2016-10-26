@@ -848,3 +848,7 @@ Lightbox image gallery
 </div>
 ```
 [View example click here!!](http://2sxc.org/dnn-app-demos/en/Apps/blueimp-Gallery)
+
+## Reference 
+- [blueimp Gallery](https://github.com/blueimp/Gallery/blob/master/README.md#desktop-browsers)
+- [blueimp Gallery App (v2) for DNN](http://2sxc.org/dnn-app-demos/en/Apps/blueimp-Gallery)
