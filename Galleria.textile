@@ -20,12 +20,14 @@ Galleria is a plugin for the JavaScript framework jQuery. You could download the
 We can include a Google hosted version of jQuery by using the following HTML in our page:
 !https://www.img.in.th/images/7ff2fbc3f8a98a37b3e01421e532c9bb.md.png!
 This link includes the jQuery library on our page. Keep in mind, that this link is version specific. The URL we used above included version 2.1.1 of jQuery, which is the current version as of November 2014 (of the version 2.0 branch).
+
 * * * * * * * Get Galleria
 The next step is to download the Galleria files.
 ------Download Galleria----
 Unzip the downloaded file. Copy the entire galleria folder into your website js folder.
 Once you've done this, your js folder should look something like this:
 !http://web.simmons.edu/~grovesd/comm244/notes/week13/galleria/images/galleria-folder.png!
+
 * * * * * * * Including the JavaScript in Your Page
 Next we need to link the Javascript file into our HTML page that we want to use Galleria on. We need links to both jQuery and the Galleria js file.
 
@@ -33,12 +35,15 @@ The two script tags should go just before the closing body tag of the document. 
 
 Also note that your file names might be slightly different.
 !https://www.img.in.th/images/32ab1019b9aea8f77fe60439ff844a6f.png!
-**************The Galleria CSS
+
+
+* * * * * * *The Galleria CSS
 
 Most of the CSS for Galleria is included with the theme, which will be loaded in the JavaScript. The only thing you must style in order for Galleria is the height of the gallery. You may optionally specify a width. If you do not specify a width, the gallery will fill the page.
 !https://www.img.in.th/images/335b8bf45418c4d73c84f979bc689402.png!
 You may your any class name you like for the gallery, just make sure it's the same in the HTML, CSS, and JavaScript.
-**************Prepping Your Images
+
+* * * * * * * Prepping Your Images
 
 The goal here is to show a thumbnail image, or group of thumbnails, and then have them link to the full size image.
 
@@ -46,7 +51,7 @@ In order for this to work, you must have all of your full size images ready in w
 
 You should save all of the images in your images folder.
 
-**************Writing the HTML for Galleria
+* * * * * * * Writing the HTML for Galleria
 
 The neat part about this kind of thing is that we don't have to do very much to our HTML in order for Galleria to work.
 
@@ -57,6 +62,6 @@ You should wrap all of your images with a block element (article, section, div).
 Here's an example of a photo gallery of some paintings:
 !https://www.img.in.th/images/2b366dbaf5d21d6779e2aba0a2fa29a4.png!
 
-**************Initialize Galleria
+* * * * * * * Initialize Galleria
 
 Galleria must be initialized after your have loaded the JavaScript files. The code below loads the classic Galleria theme and then runs Galleria.
