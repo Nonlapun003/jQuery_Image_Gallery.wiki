@@ -807,4 +807,13 @@ blueimp.Gallery([
 ```
 ## Example Screen
 
+## Example Screen
 
+Carousel image gallery
+<a data-flickr-embed="true" data-context="true"  href="https://www.flickr.com/photos/144370442@N02/29948810303/in/dateposted-public/" title="Screen Shot 2559-10-26 at 11.28.52 PM"><img src="https://c8.staticflickr.com/9/8616/29948810303_1d6ea8177f_b.jpg" width="751" height="426" alt="Screen Shot 2559-10-26 at 11.28.52 PM"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+Carousel video gallery
+<a data-flickr-embed="true" data-context="true"  href="https://www.flickr.com/photos/144370442@N02/30465679312/in/dateposted-public/" title="Screen Shot 2559-10-26 at 11.29.02 PM"><img src="https://c1.staticflickr.com/6/5644/30465679312_22a8e3430b_b.jpg" width="749" height="426" alt="Screen Shot 2559-10-26 at 11.29.02 PM"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+Lightbox image gallery
+<a data-flickr-embed="true" data-context="true"  href="https://www.flickr.com/photos/144370442@N02/29950790564/in/dateposted-public/" title="Screen Shot 2559-10-26 at 11.29.27 PM"><img src="https://c5.staticflickr.com/6/5787/29950790564_9d3d8c8da4_b.jpg" width="752" height="751" alt="Screen Shot 2559-10-26 at 11.29.27 PM"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
