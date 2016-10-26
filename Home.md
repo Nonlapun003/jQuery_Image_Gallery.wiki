@@ -1,5 +1,4 @@
-# Image Gallery 
-## Group Imagine
+# Image Gallery (Group Imagine)
 ### 1.น.ส.นลพรรณ ปานสิทธิ์ 5730213003
 ### 2.น.ส.ศศิภา หวังแก้ว 5730213008
 ### 3.Mr.Piyaboot Jaroenpong 5730213010
