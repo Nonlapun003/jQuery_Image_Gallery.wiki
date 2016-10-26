@@ -12,3 +12,60 @@
 
 5) Notice. you should copy 'data' folder with images and thumbnails and 'engine' folder with .css and .js files into the same folder with your own webpage.
 
+*How to Use*
+*Part 1 - Adding folders with images or images to website album.*
+
+From the Images menu, select Add images.... Browse to the location of the folder you'd like to add and select the images. You can also use Add images from folder..., Add images from Flickr..., Add images from Photobucket... and Add images from Picasa... options.
+!http://www.visuallightbox.com/images/help.images/add-delete.gif!
+
+Visual LightBox JS will now include these pictures. Or you can drag the images (folder) to the Visual LightBox window. The image is copied to your pictures folder and automatically added to your website gallery.
+
+If you have included the images that you do not wish to be in the website photo album, you can easily remove them. Select all images that you wish to remove from web site album, and select Delete images.. from the Images menu. You can pick and choose pictures by holding the CTRL while clicking the pictures you like.
+
+You can also use your Vista Photo Gallery projects (.vgal) in Visual LightBox.
+!http://www.visuallightbox.com/images/help.images/add-images-to-gallery.jpg!
+
+Part 2 - Adding caption.
+
+When you select an image you'll see the various information about it, such as:
+
+Caption - you can enter any comment or text about the image in the website photo gallery. When you add images from Flickr its name will appear in caption automatically. You're able to use some common html tags inside your caption to highlight some text or add links.
+!http://www.visuallightbox.com/images/help.images/add-html-code.jpg!
+
+It is not permitted to use the following tags in the caption: 
+div, dl, form, h1, h2, h3, h4, h5, h6, hr, noscript, ol, p, pre, table, ul. These tags will be automatically removed! 
+
+Path, Size - for each image, you will see the file name, full folder path; file size and date of last change.
+
+!http://www.visuallightbox.com/images/help.images/image-info.gif!
+
+*Part 3 - Editing capabilities.*
+In this website gallery software you can easily rotate your pictures using "Rotate Left" and "Rotate Right" buttons
+Right click on the picture and select "Edit images.." item to open the selected picture in your default graphic editor. You can adjust the color of pictures, as well as fix red-eye and crop out unwanted parts of an image.
+
+*Part 4 - Gallery properties.*
+From the Gallery menu, select Properties or use "Edit Gallery Properties" button on the toolbar
+On the first tab of the Gallery Properties window you can change the name of your website album and enable/disable the following properties: Slide Show, Auto play Slide Show, Zoom effect, Overlay Shadow. You can also set the Overlay shadow color and select the Engine you want to use (jQuery or Prototype + script.aculo.us).
+
+!http://www.visuallightbox.com/images/help.images/first-tab.gif!
+
+On the second tab of the Gallery Properties window you can select the thumbnail you want to use, set the Thumbnails Resolution, Thumbnails Quality, Thumbnails Titles. Select Thumbnails Format (save in PNG or JPG format). Specify the Number of columns in your photo album and the Page color.
+
+!http://www.visuallightbox.com/images/help.images/properties-window.jpg!
+
+On the third tab of the Gallery Properties window you can select the templates, the size and quality of your pictures, set background color and change the watermark.
+
+Templates window
+
+!http://www.visuallightbox.com/images/help.images/templates-window.jpg!
+
+You can establish the various sizes for exported images.
+Control the quality of output PNG and JPEG format image by defining output "Image quality" and "Thumbnail quality" parameters (0%…100%).
+
+*Part 5 - Publishing of the Visual LightBox JS.*
+When you are ready to publish your website photo album online or to a local drive for testing you should go to "Gallery/Publish Gallery". Select the publishing method: publish to folder ,publish to FTP server , paste lightbox gallery into existing html page using Insert to Page option or Create Joomla module
+
+!http://www.visuallightbox.com/images/help.images/publish-to-ftp.jpg!
+!http://www.visuallightbox.com/images/help.images/publish-to-ftp.jpg!
+
+
