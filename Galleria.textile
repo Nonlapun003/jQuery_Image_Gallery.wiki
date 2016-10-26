@@ -1,0 +1,6 @@
+Installing Galleria
+Now that we have an HTML template and jQuery in place, it's time to install Galleria itself!
+1.	Download the latest version from the Galleria website.
+2.	Extract the galleria.zip file and place the "galleria" directory where you have your HTML files.
+3.	Add the following code beneath the jQuery script tag we added earlier:
+
