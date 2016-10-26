@@ -68,4 +68,17 @@ When you are ready to publish your website photo album online or to a local driv
 !http://www.visuallightbox.com/images/help.images/publish-to-ftp.jpg!
 !http://www.visuallightbox.com/images/help.images/publish-to-ftp.jpg!
 
+*Part 6 - Save your photo gallery as project file.*
+
+When you exit Visual LightBox, you'll be asked if you want to save your project. The project consists of the pictures you choose to put on your website photo gallery and all your settings. It's a good idea to save the project, because that will allow you to change the project in case you decide to do something different with future galleries. So click Yes, then enter a name for your project. To select the location of your project, just click the Browse folders button and choose a different location. Then click Save.
+
+*Part 7 - Add Visual LightBox inside your own page.*
+
+Visual LightBox generates a special code. You can paste it in any place on your page where you want to add image gallery.
+
+    * Export your LightBox gallery using Visual LightBox app in any test folder on a local drive.
+    * Open the generated index.html file in any text editor.
+    * Copy code for Visual LightBox from the HEAD and BODY tags and paste it on your page in the HEAD tag and in the place where you want to have a gallery (inside the BODY tag).
+"Video Tutorials":https://www.youtube.com/watch?feature=player_embedded&v=WfautZL2yKc
+
 
