@@ -1,6 +1,62 @@
-Installing Galleria
+*Installing Galleria*
+
 Now that we have an HTML template and jQuery in place, it's time to install Galleria itself!
 1.	Download the latest version from the Galleria website.
 2.	Extract the galleria.zip file and place the "galleria" directory where you have your HTML files.
 3.	Add the following code beneath the jQuery script tag we added earlier:
-!http://upic.me/i/gu/bufg1.png!
+             !https://www.img.in.th/images/5ca57017cdbd1527d3cc11bf49c591c8.md.png!
+To make sure Galleria works properly add the following code inside the tag:
+!https://www.img.in.th/images/2983eba185126a75b96832b7473f55a7.png!
+The HTML file should look something like
+!https://www.img.in.th/images/9d4b7b8cfbae27cb8956f606de7595ae.png!
+
+*How to Use Galleria*
+Galleria is a jQuery plugin that creates an image gallery. This gallery includes thumbnails and allows you to cycle through the photos.
+Galleria is very easy to set up. The basic theme is free to use, but other themes cost money.
+* * * * * * * Download the JavaScript Files
+Get jQuery
+Galleria is a plugin for the JavaScript framework jQuery. You could download the library from the jQuery site. Better yet, you can use a hosted version of the library to speed up your site. Google hosts most popular JavaScript libraries.
+  ------Google Hosted Libraries------
+We can include a Google hosted version of jQuery by using the following HTML in our page:
+!https://www.img.in.th/images/7ff2fbc3f8a98a37b3e01421e532c9bb.md.png!
+This link includes the jQuery library on our page. Keep in mind, that this link is version specific. The URL we used above included version 2.1.1 of jQuery, which is the current version as of November 2014 (of the version 2.0 branch).
+* * * * * * * Get Galleria
+The next step is to download the Galleria files.
+------Download Galleria----
+Unzip the downloaded file. Copy the entire galleria folder into your website js folder.
+Once you've done this, your js folder should look something like this:
+!http://web.simmons.edu/~grovesd/comm244/notes/week13/galleria/images/galleria-folder.png!
+* * * * * * * Including the JavaScript in Your Page
+Next we need to link the Javascript file into our HTML page that we want to use Galleria on. We need links to both jQuery and the Galleria js file.
+
+The two script tags should go just before the closing body tag of the document. The Galleria JavaScript needs to reference the jQuery framework, so you must include the jQuery file first or else it will not work.
+
+Also note that your file names might be slightly different.
+!https://www.img.in.th/images/32ab1019b9aea8f77fe60439ff844a6f.png!
+**************The Galleria CSS
+
+Most of the CSS for Galleria is included with the theme, which will be loaded in the JavaScript. The only thing you must style in order for Galleria is the height of the gallery. You may optionally specify a width. If you do not specify a width, the gallery will fill the page.
+!https://www.img.in.th/images/335b8bf45418c4d73c84f979bc689402.png!
+You may your any class name you like for the gallery, just make sure it's the same in the HTML, CSS, and JavaScript.
+**************Prepping Your Images
+
+The goal here is to show a thumbnail image, or group of thumbnails, and then have them link to the full size image.
+
+In order for this to work, you must have all of your full size images ready in web format. You should then decide on a thumbnail size and prepare a thumbnail for each of your images.
+
+You should save all of the images in your images folder.
+
+**************Writing the HTML for Galleria
+
+The neat part about this kind of thing is that we don't have to do very much to our HTML in order for Galleria to work.
+
+You can use whatever tags suit the context of your HTML. All that really matters, is that you have a thumbnail image, wrapped with a link to the full file.
+
+You should wrap all of your images with a block element (article, section, div). Give the block element a class that you will use to reference your gallery. This must be the same class used in the CSS, HTML, and JavaScript. This example uses the class 'galleria', but you can use whatever you want.
+
+Here's an example of a photo gallery of some paintings:
+!https://www.img.in.th/images/2b366dbaf5d21d6779e2aba0a2fa29a4.png!
+
+**************Initialize Galleria
+
+Galleria must be initialized after your have loaded the JavaScript files. The code below loads the classic Galleria theme and then runs Galleria.
