@@ -83,6 +83,7 @@ Galleria must be initialized after your have loaded the JavaScript files. The co
 
 "You can Click here to go to Galleria Example":http://web.simmons.edu/~grovesd/comm244/notes/week13/galleria/galleria-demo.html
 
+*Sample code*
 !https://www.img.in.th/images/6512d57690adfa2077cf5d4b61d3c473.png!
 
 "Result of Sample code click here!!!!":http://www.javascriptoo.com/galleria/example
