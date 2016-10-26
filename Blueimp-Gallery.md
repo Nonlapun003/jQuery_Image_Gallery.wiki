@@ -815,3 +815,6 @@ Carousel video gallery
 
 Lightbox image gallery
 <a data-flickr-embed="true" data-context="true"  href="https://www.flickr.com/photos/144370442@N02/29950790564/in/dateposted-public/" title="Screen Shot 2559-10-26 at 11.29.27 PM"><img src="https://c5.staticflickr.com/6/5787/29950790564_9d3d8c8da4_b.jpg" width="752" height="751" alt="Screen Shot 2559-10-26 at 11.29.27 PM"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+## Sample code
+
