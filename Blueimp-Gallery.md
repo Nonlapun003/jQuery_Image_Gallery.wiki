@@ -807,8 +807,6 @@ blueimp.Gallery([
 ```
 ## Example Screen
 
-## Example Screen
-
 Carousel image gallery
 <a data-flickr-embed="true" data-context="true"  href="https://www.flickr.com/photos/144370442@N02/29948810303/in/dateposted-public/" title="Screen Shot 2559-10-26 at 11.28.52 PM"><img src="https://c8.staticflickr.com/9/8616/29948810303_1d6ea8177f_b.jpg" width="751" height="426" alt="Screen Shot 2559-10-26 at 11.28.52 PM"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
