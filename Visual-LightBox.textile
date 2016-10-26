@@ -12,6 +12,7 @@
 
 5) Notice. you should copy 'data' folder with images and thumbnails and 'engine' folder with .css and .js files into the same folder with your own webpage.
 
+
 *How to Use*
 
 *Part 1 - Adding folders with images or images to website album.*
@@ -82,6 +83,14 @@ Visual LightBox generates a special code. You can paste it in any place on your 
     * Copy code for Visual LightBox from the HEAD and BODY tags and paste it on your page in the HEAD tag and in the place where you want to have a gallery (inside the BODY tag).
 "Video Tutorials":https://www.youtube.com/watch?feature=player_embedded&v=WfautZL2yKc
 
+*Example Screen*
+!https://www.img.in.th/images/07ee19b049945ff6cf2d94a7bd47eec9.md.png!
+"Click here to see Demo":http://visuallightbox.com/responsive-lightbox-turquoise-demo.html
+
+*Sample code*
+!https://www.img.in.th/images/7a2562f4bbe92f19095dd774469dff2b.png!
+
+!https://www.img.in.th/images/d76b248694e3f98e42c8bf38ba4620de.png!
 
 
 
