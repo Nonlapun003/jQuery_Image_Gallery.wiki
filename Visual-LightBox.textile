@@ -1,0 +1,13 @@
+*How can I install jquery lightbox for html on page?*
+1) Create your gallery in VisualLightBox and publish it on a local drive in any test folder.
+2) Open index.html file from the saved folder in any text editor (you'll find 'engine' and 'data' folders in this saved folder also).
+3) Copy code for the HEAD section and paste it inside the HEAD section of you own webpage, for example:
+
+!https://www.img.in.th/images/66378d1015806ef9c31f979609f2e8ee.png!
+
+4) Copy code for the BODY section and paste it inside the Body section of you own web page in the place where you want to have a gallery, for example:
+
+!https://www.img.in.th/images/6dbd06781f5c1d17e016dbd44d092e9c.png!
+
+5) Notice. you should copy 'data' folder with images and thumbnails and 'engine' folder with .css and .js files into the same folder with your own webpage.
+
