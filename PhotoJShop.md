@@ -3,3 +3,7 @@ PhotoJShop is a JavaScript library for photo editing using the canvas and kernel
 
 The idea is to provide a simple library to developers that will allow quick integration of photo filters to their website.
 
+## Setup
+
+
+## 
