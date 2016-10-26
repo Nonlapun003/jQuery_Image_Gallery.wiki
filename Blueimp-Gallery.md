@@ -96,7 +96,7 @@ blueimp.Gallery(
 </script>
 ```
 
-Using Blueimp gallery
+## Using Blueimp gallery
 
 ## Options
 
