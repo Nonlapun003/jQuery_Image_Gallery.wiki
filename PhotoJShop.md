@@ -79,3 +79,4 @@ if(x.isFunction(n))while(r=o[i++])"+"===r[0]?(r=r.slice(1)||"*",(e[r]=e[r]||[]).
 ## Reference
 - [photojshop](https://github.com/aurbano/PhotoJShop)
 - [jQuery Plugin](http://plugins.jquery.com/photojshop/)
+- [PhotoJShop Demo](https://urbanoalvarez.es/photojshop/)
