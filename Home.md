@@ -2,14 +2,14 @@
 Welcome to Image Gallery wiki
 
 ## Group members (Group Imagine)
-1.น.ส.นลพรรณ ปานสิทธิ์			5730213003
+1.Miss Nonlapun Pansit			5730213003
 
 2.Miss Sasipa Wangkouw		5730213008
 
-3.Mr.Piyaboot Jaroenpong	5730213010
+3.Mr. Piyaboot Jaroenpong	5730213010
 
-4.นายรุสลาน หะมะ				5730213063
+4.Mr. Ruslan Hama			5730213063
 
-5.นายธรรมรงค์ วงศ์สวัสดิ์			5730213085
+5.Mr. Thummarong Wongsawat		5730213085
 
-6.นายวรัญญู กีรติโชติ				5730213099
+6.Mr. Warunyou Keeratichot				5730213099
