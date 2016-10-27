@@ -68,7 +68,6 @@ Control the quality of output PNG and JPEG format image by defining output "Imag
 When you are ready to publish your website photo album online or to a local drive for testing you should go to "Gallery/Publish Gallery". Select the publishing method: publish to folder ,publish to FTP server , paste lightbox gallery into existing html page using Insert to Page option or Create Joomla module
 
 !http://www.visuallightbox.com/images/help.images/publish-to-ftp.jpg!
-!http://www.visuallightbox.com/images/help.images/publish-to-ftp.jpg!
 
 *Part 6 - Save your photo gallery as project file.*
 
