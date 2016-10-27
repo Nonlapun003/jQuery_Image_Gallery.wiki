@@ -1,3 +1,4 @@
+### Navigation
 - [Home](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki)
 - [Blueimp Gallery](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/Blueimp-Gallery)
 - [Galleria](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/Galleria)
