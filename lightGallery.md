@@ -27,7 +27,7 @@
 
 ##Browser support
 
-lightgallery supports all major browsers including IE 8 and above..
+    lightgallery supports all major browsers including IE 8 and above..
 
 ##Installation
 
@@ -44,16 +44,16 @@ You can also directly download lightgallery from github.
 
 ###Cdnjs
 
-If you prefer to use a CDN you can load files via cdnjs
+   If you prefer to use a CDN you can load files via cdnjs
 
 ##Include CSS and Javascript files
 
-First of all add lightgallery.css in the <head> of the document.
+      First of all add lightgallery.css in the <head> of the document.
    <head>
         <link type="text/css" rel="stylesheet" href="css/lightGallery.css" /> 
    </head>
 
-Then include jQuery and lightgallery.min.js into your document. If you want to include any lightgallery plugin you can include it after lightgallery.min.js.
+     Then include jQuery and lightgallery.min.js into your document. If you want to include any lightgallery plugin you can include it after lightgallery.min.js.
 
 <body>
     ....
@@ -72,7 +72,7 @@ Then include jQuery and lightgallery.min.js into your document. If you want to i
 </body>  
 
 
-lightGallery also supports AMD, CommonJS and ES6 modules. When you use AMD make sure that lightgallery.js is loaded before lightgallery modules.
+     lightGallery also supports AMD, CommonJS and ES6 modules. When you use AMD make sure that lightgallery.js is loaded before lightgallery modules.
 
 `require(['./lightgallery.js'], function() {
     require(["./lg-zoom.js", "./lg-thumbnail.js"], function(){
@@ -82,7 +82,7 @@ lightGallery also supports AMD, CommonJS and ES6 modules. When you use AMD make 
 
 ##The markup
 
-lightgallery does not force you to use any kind of markup. you can use whatever markup you want. But i suggest you to use the following markup. Here you can find the detailed examples of deferent kind of markups.
+     lightgallery does not force you to use any kind of markup. you can use whatever markup you want. But i suggest you to use the following markup. Here you can find the detailed examples of deferent kind of markups.
 
 `<div id="lightgallery">
   <a href="img/img1.jpg">
@@ -104,7 +104,7 @@ Finally you need to initiate the gallery by adding the following code.
 </script>`
 
 ##Gallery with animated thumbnails
-Lightgallery allows you to create animated thumbnails for your gallery with the help of thumbnail plugin. It supports touch swipe navigation on touchscreen devices as well as mouse drag for desktops. It also allows users to navigate between thumbnails via swipe of their fingers or mouse drag.
+       Lightgallery allows you to create animated thumbnails for your gallery with the help of thumbnail plugin. It supports touch swipe navigation on touchscreen devices as well as mouse drag for desktops. It also allows users to navigate between thumbnails via swipe of their fingers or mouse drag.
 
 ![](https://www.img.in.th/images/bf8c90ec0e9ddcde5c61d9aafb70eb9f.png)
 
@@ -138,7 +138,7 @@ Lightgallery require the thumbnail plugin to be included in your document.
 
 
 ##Plugin dependency
-Lightgallery require the thumbnail plugin to be included in your document.
+    Lightgallery require the thumbnail plugin to be included in your document.
 
 ##HTML structure
 `<div id="aniimated-thumbnials">
