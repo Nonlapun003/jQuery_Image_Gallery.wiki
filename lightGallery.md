@@ -1,4 +1,4 @@
-A customizable, modular, responsive, lightbox gallery plugin for jQuery. 
+# lightbox gallery plugin for jQuery. 
 
 ![](https://raw.githubusercontent.com/sachinchoolur/lightGallery/master/lib/lg.png)
 
@@ -25,37 +25,34 @@ A customizable, modular, responsive, lightbox gallery plugin for jQuery.
 20. Font icon support.
 21. And many more.
 
-Browser support
+##Browser support
 
 lightgallery supports all major browsers including IE 8 and above..
 
-Installation
+##Installation
 
-Install with Bower
+###Install with Bower
 
-You can install lightgallery using the Bower package manager.
-
-$ bower install lightgallery --save
-npm
-
-You can also find lightgallery on npm.
-
-$ npm install lightgallery
-Download from Github
+     You can install lightgallery using the Bower package manager.
+           $ bower install lightgallery --save
+###npm
+   You can also find lightgallery on npm.
+      $ npm install lightgallery
+     Download from Github
 
 You can also directly download lightgallery from github.
 
-Cdnjs
+###Cdnjs
 
 If you prefer to use a CDN you can load files via cdnjs
 
-Include CSS and Javascript files
+##Include CSS and Javascript files
 
 First of all add lightgallery.css in the <head> of the document.
+   <head>
+        <link type="text/css" rel="stylesheet" href="css/lightGallery.css" /> 
+   </head>
 
-<head>
-    <link type="text/css" rel="stylesheet" href="css/lightGallery.css" /> 
-</head>
 Then include jQuery and lightgallery.min.js into your document. If you want to include any lightgallery plugin you can include it after lightgallery.min.js.
 
 <body>
@@ -73,18 +70,20 @@ Then include jQuery and lightgallery.min.js into your document. If you want to i
     <script src="js/lg-thumbnail.min.js"></script>
     <script src="js/lg-fullscreen.min.js"></script>
 </body>  
+
+
 lightGallery also supports AMD, CommonJS and ES6 modules. When you use AMD make sure that lightgallery.js is loaded before lightgallery modules.
 
-require(['./lightgallery.js'], function() {
+`require(['./lightgallery.js'], function() {
     require(["./lg-zoom.js", "./lg-thumbnail.js"], function(){
         $("#lightgallery").lightGallery(); 
     });
-});
-The markup
+});`
+
+##The markup
 
 lightgallery does not force you to use any kind of markup. you can use whatever markup you want. But i suggest you to use the following markup. Here you can find the detailed examples of deferent kind of markups.
-
-<div id="lightgallery">
+`<div id="lightgallery">
   <a href="img/img1.jpg">
       <img src="img/thumb1.jpg" />
   </a>
@@ -92,13 +91,14 @@ lightgallery does not force you to use any kind of markup. you can use whatever 
       <img src="img/thumb2.jpg" />
   </a>
   ...
-</div>
-Call the plugin
+</div>`
+
+##Call the plugin
 
 Finally you need to initiate the gallery by adding the following code.
-
-<script type="text/javascript">
+`<script type="text/javascript">
     $(document).ready(function() {
         $("#lightgallery").lightGallery(); 
     });
-</script>
+</script>`
+
