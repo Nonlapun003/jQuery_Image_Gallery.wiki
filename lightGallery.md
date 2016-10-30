@@ -25,16 +25,22 @@ A customizable, modular, responsive, lightbox gallery plugin for jQuery.
 20. Font icon support.
 21. And many more.
 
-###  Browser support
--lightgallery supports all major browsers including IE 8 and above..
+Browser support
+
+lightgallery supports all major browsers including IE 8 and above..
 
 Installation
--Install with Bower
-       You can install lightgallery using the Bower package manager.
-      ** $ bower install lightgallery --save**
-You can also find lightgallery on npm.
-       $ npm install lightgallery
 
+Install with Bower
+
+You can install lightgallery using the Bower package manager.
+
+$ bower install lightgallery --save
+npm
+
+You can also find lightgallery on npm.
+
+$ npm install lightgallery
 Download from Github
 
 You can also directly download lightgallery from github.
@@ -87,8 +93,8 @@ lightgallery does not force you to use any kind of markup. you can use whatever 
   </a>
   ...
 </div>
-
 Call the plugin
+
 Finally you need to initiate the gallery by adding the following code.
 
 <script type="text/javascript">
