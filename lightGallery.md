@@ -87,8 +87,8 @@ lightgallery does not force you to use any kind of markup. you can use whatever 
   </a>
   ...
 </div>
-Call the plugin
 
+Call the plugin
 Finally you need to initiate the gallery by adding the following code.
 
 <script type="text/javascript">
