@@ -130,3 +130,11 @@ Lightgallery require the thumbnail plugin to be included in your document.
     thumbnail:true
 }); `
 
+##Gallery without animated thumbnails
+
+![](https://www.img.in.th/images/bf8c90ec0e9ddcde5c61d9aafb70eb9f.png)
+
+![](https://www.img.in.th/images/fb190bf2d5536562efe8a442ad576c94.png)
+
+
+
