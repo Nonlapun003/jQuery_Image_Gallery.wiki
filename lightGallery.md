@@ -83,6 +83,7 @@ lightGallery also supports AMD, CommonJS and ES6 modules. When you use AMD make 
 ##The markup
 
 lightgallery does not force you to use any kind of markup. you can use whatever markup you want. But i suggest you to use the following markup. Here you can find the detailed examples of deferent kind of markups.
+
 `<div id="lightgallery">
   <a href="img/img1.jpg">
       <img src="img/thumb1.jpg" />
@@ -107,6 +108,8 @@ Lightgallery allows you to create animated thumbnails for your gallery with the 
 
 ![](https://www.img.in.th/images/bf8c90ec0e9ddcde5c61d9aafb70eb9f.png)
 
+![](https://www.img.in.th/images/2d60e7769014db3c679c542af65f4b29.png)
+
 ##Plugin dependency
 Lightgallery require the thumbnail plugin to be included in your document.
 
@@ -121,4 +124,9 @@ Lightgallery require the thumbnail plugin to be included in your document.
   </a>
   ...
 </div>`
+
+##Javascript
+`$('#aniimated-thumbnials').lightGallery({
+    thumbnail:true
+}); `
 
