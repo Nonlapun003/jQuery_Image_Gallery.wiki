@@ -157,3 +157,7 @@ Lightgallery require the thumbnail plugin to be included in your document.
     animateThumb: false,
     showThumbByDefault: false
 }); `
+
+## Reference 
+- [light Gallery](http://sachinchoolur.github.io/lightGallery/demos/)
+- [light Demo](https://github.com/sachinchoolur/lightGallery#download-from-github)
