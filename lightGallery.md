@@ -137,4 +137,23 @@ Lightgallery require the thumbnail plugin to be included in your document.
 ![](https://www.img.in.th/images/fb190bf2d5536562efe8a442ad576c94.png)
 
 
+##Plugin dependency
+Lightgallery require the thumbnail plugin to be included in your document.
 
+##HTML structure
+`<div id="aniimated-thumbnials">
+  <a href="img/img1.jpg">
+    <img src="img/thumb1.jpg" />
+  </a>
+  <a href="img/img2.jpg">
+    <img src="img/thumb2.jpg" />
+  </a>
+  ...
+</div>`
+
+##Javascript
+`$('#aniimated-thumbnials').lightGallery({
+    thumbnail:true,
+    animateThumb: false,
+    showThumbByDefault: false
+}); `
