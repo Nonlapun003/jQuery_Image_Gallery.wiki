@@ -6,16 +6,16 @@
 <script src="/jqeury.fast-Slider/jquery.fast-Slider.js"></script>`
 
 Create slider stylesheet
-`#demo {
+`demo {
     width: 400px;
     height: 200px;
     padding: 0 30px;
 }
-#demo ul, #demo li {
+demo ul, #demo li {
     margin: 0;
     padding: 0;
 }
-#demo img {
+demo img {
     margin: 0;
     padding: 0;
     border: 0;
