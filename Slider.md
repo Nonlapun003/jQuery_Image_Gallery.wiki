@@ -101,5 +101,10 @@ Slider gallary mode
 
 
 
+## Reference
+- [jQeury.Slider](https://github.com/CreoArt/jquery.fast-Slider#jqeuryslider)
+- [Demo slider](http://creoart.org/jquery.fast-Slider/)
+
+
 
 
