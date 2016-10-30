@@ -102,3 +102,7 @@ Finally you need to initiate the gallery by adding the following code.
     });
 </script>`
 
+##Gallery with animated thumbnails
+Lightgallery allows you to create animated thumbnails for your gallery with the help of thumbnail plugin. It supports touch swipe navigation on touchscreen devices as well as mouse drag for desktops. It also allows users to navigate between thumbnails via swipe of their fingers or mouse drag.
+
+![](<img src="https://www.img.in.th/images/bf8c90ec0e9ddcde5c61d9aafb70eb9f.png" border="0">)
