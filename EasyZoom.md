@@ -56,8 +56,7 @@ var api = $easyzoom.data('easyZoom');
 Global options can be specified via the standard jQuery plugin interface or as data attributes on individual EasyZoom elements. Remember that camelCase options should be written as hyphen-separated attributes, for example the preventClicks option would be defined on the element with the data-prevent-clicks attribute.
 
 
-
-
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30608528972/in/dateposted-public/" title="Screenshot (36)"><img src="https://c5.staticflickr.com/6/5463/30608528972_eb3e0f29f8_b.jpg" width="655" height="517" alt="Screenshot (36)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 
 
