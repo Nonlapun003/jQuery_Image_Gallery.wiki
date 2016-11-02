@@ -75,9 +75,5 @@ Removes all events and elements created and attached by EasyZoom.
 
 Easily switch the standard and zoom image sources. To display retina images via the srcset attribute, use the optional srcset argument.
 
+#####Example
 
-<div class="easyzoom easyzoom--overlay is-ready">
-				<a href="example-images/1_zoom.jpg">
-					<img src="example-images/1_standard.jpg" alt="" width="640" height="360">
-				</a>
-			</div>
