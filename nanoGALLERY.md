@@ -63,7 +63,8 @@ Setup of the plugin differs depending on the usage method:
       });
  ```
 
-    - Use inline elements
+       - Use inline elements
+
 Use a list of images using HREF attribute
 
 **Set up your HTML:**
@@ -88,3 +89,44 @@ And add some ``<A>`` elements to this container. Each element points to one imag
       });
   });
 ```
+
+
+API
+Define the list of images using API
+
+Set up your HTML:
+
+Put a <DIV> element in the <BODY> of your HTML page where you want the gallery to be displayed.
+
+
+  <div id="nanoGallery4"></div>
+        
+
+Initialize the script:
+
+Use the items parameter to set the list of images.
+
+
+  $(document).ready(function () {
+    $("#nanoGallery4").nanoGallery({
+        thumbnailWidth:100,thumbnailHeight:100,
+        items: [
+            {
+                // image url
+                src: 'demonstration/img_01.jpg',		
+                // thumbnail url
+                srct: 'demonstration/img_01t.jpg',		
+                // Title
+                title: 'image 1',
+                // Description
+                description : 'image 1 description'		
+            },
+            {
+                src: 'demonstration/img_02.jpg',
+                srct: 'demonstration/img_02t.jpg',
+                title: 'image 2' 
+            }
+        ]
+    });
+  });
+       
