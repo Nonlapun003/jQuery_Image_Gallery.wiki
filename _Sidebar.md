@@ -7,4 +7,4 @@
 - [lightGallery](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/lightGallery)
 - [Slider](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/Slider)
 - [nanoGALLERY](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/nanoGALLERY)
-- [EasyZoom]()
+- [EasyZoom](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/EasyZoom)
