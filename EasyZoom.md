@@ -57,6 +57,27 @@ Global options can be specified via the standard jQuery plugin interface or as d
 
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30608528972/in/dateposted-public/" title="Screenshot (36)"><img src="https://c5.staticflickr.com/6/5463/30608528972_eb3e0f29f8_b.jpg" width="655" height="517" alt="Screenshot (36)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+#####API
+
+**.show([MouseEvent|TouchEvent], [Boolean])**
+
+Displays the zoom image flyout. Optionally takes an instance of a [mouse](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent) or [touch event](https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent) and can be set to only display the flyout if the mouse is over the target.
+
+**.hide()**
+
+Removes the zoom image flyout.
+
+**.teardown()**
+
+Removes all events and elements created and attached by EasyZoom.
+
+**.swap(standardSrc, zoomSrc, [srcset])**
+
+Easily switch the standard and zoom image sources. To display retina images via the srcset attribute, use the optional srcset argument.
 
 
-
+<div class="easyzoom easyzoom--overlay is-ready">
+				<a href="example-images/1_zoom.jpg">
+					<img src="example-images/1_standard.jpg" alt="" width="640" height="360">
+				</a>
+			</div>
