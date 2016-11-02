@@ -25,20 +25,20 @@ Setup of the plugin differs depending on the usage method:
      **Set up your HTML:**
 
        Put a ``<DIV>`` element in the ``<BODY>`` of your HTML page where you want the gallery to be displayed.
+
        ```HTML
        <div id="nanoGallery1"></div>
        ```
-  ```HTML
-       ```
+ 
      **Initialize the script:**
- ```HTML
+```JAvaScript
        $(document).ready(function () {
           $("#nanoGallery1").nanoGallery({
             kind: 'flickr',
             userID: '34858669@N00'
           });
       });
-       ```
+```
 **To retrieve your Flickr user ID, use this page -> ** [Flickr userID](https://www.flickr.com/services/api/explore/flickr.people.findByUsername)
 
 *Self hosted images
@@ -52,7 +52,7 @@ Setup of the plugin differs depending on the usage method:
      **nanoPhotosProvider** is a PHP application. It must be installed on your web server.
      
      **Script example:**
- ```HTML
+ ```JavaScript
  jQuery(document).ready(function () {
       jQuery("#nanoGallery1").nanoGallery({
           thumbnailWidth: 150,
@@ -61,6 +61,6 @@ Setup of the plugin differs depending on the usage method:
           jsonProvider: 'http://mywebsever.com/mypath/nanoPhotosProvider/nanoPhotosProvider.php',
       });
   });
-       ```
+ ```
 
  
