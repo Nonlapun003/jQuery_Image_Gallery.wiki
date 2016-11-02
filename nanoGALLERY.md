@@ -37,7 +37,7 @@ Setup of the plugin differs depending on the usage method:
             kind: 'flickr',
             userID: '34858669@N00'
           });
-      });
+       });
 ```
 **To retrieve your Flickr user ID, use this page -> ** [Flickr userID](https://www.flickr.com/services/api/explore/flickr.people.findByUsername)
 
@@ -59,8 +59,32 @@ Setup of the plugin differs depending on the usage method:
           thumbnailHeight: 150,
           kind: 'json',
           jsonProvider: 'http://mywebsever.com/mypath/nanoPhotosProvider/nanoPhotosProvider.php',
+        });
       });
-  });
  ```
 
- 
+    - Use inline elements
+Use a list of images using HREF attribute
+
+**Set up your HTML:**
+
+Put a ``<DIV>`` element in the ``<BODY>`` of your HTML page where you want the gallery to be displayed.
+And add some ``<A>`` elements to this container. Each element points to one image.
+
+```HTML
+  <div id="nanoGallery3">
+      <a href="img_01.jpg" data-ngthumb="img_01t.jpg" data-ngdesc="Description1">Title Image1</a>
+      <a href="img_02.jpg" data-ngthumb="img_02ts.jpg" data-ngdesc="Image 2 description">Title Image2</a>
+      <a href="img_03.jpg" data-ngthumb="img_03t.jpg">Title Image3</a>
+  </div>
+```      
+
+**Initialize the script:**
+
+```HTML
+  $(document).ready(function () {
+      $("#nanoGallery3").nanoGallery({
+          itemsBaseURL:'http://brisbois.fr/nanogallery/demonstration/'
+      });
+  });
+```
