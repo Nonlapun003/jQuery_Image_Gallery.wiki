@@ -1,0 +1,66 @@
+# jQuery nanoGALLERY
+
+Image gallery simplified. Touch enabled, responsive, justified/cascading/grid layout and it supports cloud storage. Featuring multi-level navigation in albums, lightbox, combinable hover effects on thumbnails, slideshow, fullscreen, pagination, image lazy load, themes, deep linking, browser back/forward navigation, i18n, and pulling in Flickr, Picasa and Google+ photo albums among others.
+
+## Setup
+
+**1. Download the script and include the JS and CSS files in the <HEAD> of your HTML page**
+
+First include the jQuery library (if it is not already present in your page):
+```HTML
+<script type="text/javascript" src="http://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+```
+Then, include the CSS and JS files:
+```HTML
+ <link href="css/nanogallery.min.css" rel="stylesheet" type="text/css">
+ <script type="text/javascript" src="jquery.nanogallery.min.js"></script>
+```
+
+**2. Setup your HTML in the <BODY> and initialize the nanoGALLERY script**
+
+Setup of the plugin differs depending on the usage method:
+
+* Cloud Storage / Online Photo Sharing Website: 
+   - Flickr Storage
+     **Set up your HTML:**
+
+       Put a ``<DIV>`` element in the ``<BODY>`` of your HTML page where you want the gallery to be displayed.
+       ```HTML
+       <div id="nanoGallery1"></div>
+       ```
+  ```HTML
+       ```
+     **Initialize the script:**
+ ```HTML
+       $(document).ready(function () {
+          $("#nanoGallery1").nanoGallery({
+            kind: 'flickr',
+            userID: '34858669@N00'
+          });
+      });
+       ```
+**To retrieve your Flickr user ID, use this page -> ** [Flickr userID](https://www.flickr.com/services/api/explore/flickr.people.findByUsername)
+
+*Self hosted images
+   - nanoPhotosProvider
+
+     **Use the extension nanoPhotosProvider**
+
+     **nanoPhotosProvider** is an extension to publish your self-hosted photos simply and automatically to nanoGALLERY.
+     The content of the gallery is provided on demand when browsing the albums.
+     Thumbnails are generated automatically.
+     **nanoPhotosProvider** is a PHP application. It must be installed on your web server.
+     
+     **Script example:**
+ ```HTML
+ jQuery(document).ready(function () {
+      jQuery("#nanoGallery1").nanoGallery({
+          thumbnailWidth: 150,
+          thumbnailHeight: 150,
+          kind: 'json',
+          jsonProvider: 'http://mywebsever.com/mypath/nanoPhotosProvider/nanoPhotosProvider.php',
+      });
+  });
+       ```
+
+ 
