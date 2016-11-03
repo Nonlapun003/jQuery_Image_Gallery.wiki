@@ -43,7 +43,20 @@ The two script tags should go just before the closing body tag of the document. 
 
 Also note that your file names might be slightly different.
 
-!https://www.img.in.th/images/32ab1019b9aea8f77fe60439ff844a6f.png!
+<pre><code><!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Galleria Example</title>
+  </head>
+
+  <body>
+    <!-- All of your content -->
+
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+    <script src="js/galleria/galleria-1.4.2.min.js"></script>
+</body>
+</html></code></pre>
 
 * * * * * * *The Galleria CSS
 
