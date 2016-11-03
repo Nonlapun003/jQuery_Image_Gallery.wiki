@@ -84,8 +84,13 @@ You should wrap all of your images with a block element (article, section, div).
 
 Here's an example of a photo gallery of some paintings:
 
-!https://www.img.in.th/images/2b366dbaf5d21d6779e2aba0a2fa29a4.png!
-
+<pre><code><section class="galleria">
+   <a href="images/kj_cosmopolitan.jpg"><img src="images/kj_cosmopolitan-sm.jpg"></a>
+   <a href="images/kj_morse.jpg"><img src="images/kj_morse-sm.jpg"></a>
+   <a href="images/kj_riccar.jpg"><img src="images/kj_riccar-sm.jpg"></a>
+   <a href="images/kj_sewmor.jpg"><img src="images/kj_sewmor-sm.jpg"></a>
+   <a href="images/kj_spencer.jpg"><img src="images/kj_spencer-sm.jpg"></a>
+</section></code></pre>
 * * * * * * * Initialize Galleria
 
 Galleria must be initialized after your have loaded the JavaScript files. The code below loads the classic Galleria theme and then runs Galleria.
