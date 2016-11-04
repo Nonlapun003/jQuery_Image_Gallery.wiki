@@ -77,3 +77,4 @@ Easily switch the standard and zoom image sources. To display retina images via 
 
 #####Example
 
+////test///
