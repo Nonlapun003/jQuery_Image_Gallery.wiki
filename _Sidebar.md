@@ -4,6 +4,7 @@
 - [EasyZoom](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/EasyZoom)
 - [Galleria](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/Galleria)
 - [lightGallery](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/lightGallery)
+- [ImagesLoaded]()
 - [nanoGALLERY](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/nanoGALLERY)
 - [PhotoJShop](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/PhotoJShop)
 - [Slider](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/Slider)
