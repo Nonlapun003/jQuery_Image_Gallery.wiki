@@ -80,43 +80,8 @@ Easily switch the standard and zoom image sources. To display retina images via 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30669487882/in/photolist-NJa9eQ" title="bandicam 2016-11-05 13-17-07-401"><img src="https://c3.staticflickr.com/6/5607/30669487882_8dc28278f3_b.jpg" width="1024" height="578" alt="bandicam 2016-11-05 13-17-07-401"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 
-<a href="https://github.com/i-like-robots/EasyZoom">
-     <img style="position:absolute; top:0; right:0;border:0;
-     "src="https://s3.amazonaws.com/github/ribbons/forkme_right_darkblue_121621.png" alt="Fork me on GitHub">
-</a>
-
-<script src="https://code.jquery.com/jquery-1.10.2.min.js"></script>
-
-<script src="dist/easyzoom.js"></script>
-
-<script>
-		// Instantiate EasyZoom instances
-		var $easyzoom = $('.easyzoom').easyZoom();
-
-		// Setup thumbnails example
-		var api1 = $easyzoom.filter('.easyzoom--with-thumbnails').data('easyZoom');
-
-		$('.thumbnails').on('click', 'a', function(e) {
-			var $this = $(this);
-
-			e.preventDefault();
-
-			// Use EasyZoom's `swap` method
-			api1.swap($this.data('standard'), $this.attr('href'));
-		});
-
-		// Setup toggles example
-		var api2 = $easyzoom.filter('.easyzoom--with-toggle').data('easyZoom');
-
-		$('.toggle').on('click', function() {
-			var $this = $(this);
-
-			if ($this.data("active") === true) {
-				$this.text("Switch on").data("active", false);
-				api2.teardown();
-			} else {
-				$this.text("Switch off").data("active", true);
-				api2._init();
-			}
-		});
-	</script>
+<div class="easyzoom easyzoom--overlay is-ready">
+				<a href="example-images/1_zoom.jpg">
+					<img src="example-images/1_standard.jpg" alt="" width="640" height="360">
+				</a>
+			</div>
