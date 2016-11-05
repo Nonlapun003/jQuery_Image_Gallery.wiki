@@ -4,12 +4,32 @@
 2) Open index.html file from the saved folder in any text editor (you'll find 'engine' and 'data' folders in this saved folder also).
 3) Copy code for the HEAD section and paste it inside the HEAD section of you own webpage, for example:
 
-!https://www.img.in.th/images/66378d1015806ef9c31f979609f2e8ee.png!
-
+<pre><code><head>
+...
+<!-- Start VisualLightBox.com HEAD section -->
+<link rel="stylesheet" href="engine/css/vlightbox.css" type="text/css" />
+<style type="text/css">#vlightbox a#vlb{display:none}</style>
+<link rel="stylesheet" href="engine/css/visuallightbox.css" type="text/css" media="screen" />
+<script src="engine/js/jquery.min.js" type="text/javascript"></script>
+<!-- End VisualLightBox.com HEAD section -->
+...
+</head></code></pre>
 4) Copy code for the BODY section and paste it inside the Body section of you own web page in the place where you want to have a gallery, for example:
 
-!https://www.img.in.th/images/6dbd06781f5c1d17e016dbd44d092e9c.png!
-
+<pre><code><body>
+...
+<div align="center">
+<!-- Start VisualLightBox.com BODY section -->
+<div id="vlightbox">
+<a class="vlightbox" href="data/images/1.jpg" title="1"><img src="data/thumbnails/1.jpg" alt="1"/></a>
+<a class="vlightbox" href="data/images/10.jpg" title="10"><img src="data/thumbnails/10.jpg" alt="10"/></a>
+<a id="vlb" href="http://visuallightbox.com">Photo Gallery Creator by VisualLightBox.com v3.1</a>
+<script src="engine/js/visuallightbox.js" type="text/javascript"></script>
+</div>
+<!-- End VisualLightBox.com BODY section -->
+</div>
+...
+</body</code></pre>
 5) Notice. you should copy 'data' folder with images and thumbnails and 'engine' folder with .css and .js files into the same folder with your own webpage.
 
 
