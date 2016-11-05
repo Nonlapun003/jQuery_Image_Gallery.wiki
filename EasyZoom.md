@@ -81,7 +81,7 @@ Easily switch the standard and zoom image sources. To display retina images via 
 
 
 <div class="easyzoom easyzoom--overlay is-ready">
-				<a href="example-images/1_zoom.jpg">
-					<img src="example-images/1_standard.jpg" alt="" width="640" height="360">
-				</a>
-			</div>
+	<a href="https://github.com/Nonlapun003/jQuery_Image_Gallery/blob/master/example-images/1_standard.jpg">
+	<img src="example-images/1_standard.jpg" alt="" width="640" height="360">
+	</a>
+</div>
