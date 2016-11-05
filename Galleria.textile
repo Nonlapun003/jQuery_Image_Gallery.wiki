@@ -41,7 +41,7 @@ Galleria is a plugin for the JavaScript framework jQuery. You could download the
   ------Google Hosted Libraries------
 We can include a Google hosted version of jQuery by using the following HTML in our page:
 
-!https://www.img.in.th/images/7ff2fbc3f8a98a37b3e01421e532c9bb.md.png!
+<pre><code><script src="http://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script></code></pre>
 
 This link includes the jQuery library on our page. Keep in mind, that this link is version specific. The URL we used above included version 2.1.1 of jQuery, which is the current version as of November 2014 (of the version 2.0 branch).
 
@@ -79,8 +79,9 @@ Also note that your file names might be slightly different.
 
 Most of the CSS for Galleria is included with the theme, which will be loaded in the JavaScript. The only thing you must style in order for Galleria is the height of the gallery. You may optionally specify a width. If you do not specify a width, the gallery will fill the page.
 
-!https://www.img.in.th/images/335b8bf45418c4d73c84f979bc689402.png!
-
+<pre><code>.galleria {
+   height: 400px;       /* Change the height to whatever you want */
+}</code></pre>
 You may your any class name you like for the gallery, just make sure it's the same in the HTML, CSS, and JavaScript.
 
 * * * * * * * Prepping Your Images
