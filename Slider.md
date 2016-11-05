@@ -2,10 +2,12 @@
 
 ##Install
     Insert this code before tag </head>
+```html
 `<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
 <script src="/jqeury.fast-Slider/jquery.fast-Slider.js"></script>`
-
+```
 Create slider stylesheet
+```html
 `demo {
     width: 400px;
     height: 200px;
@@ -20,7 +22,9 @@ demo img {
     padding: 0;
     border: 0;
 }
+```
 // Next buttom
+```html
 .next {
     position: absolute;
     top: 0;
@@ -31,7 +35,9 @@ demo img {
     background: url(/images/slider-next.png) no-repeat center #fff;
     z-index: 1;
 }
+```
 // Prev buttom
+```html
 .prev {
     position: absolute;
     top: 0;
@@ -42,9 +48,9 @@ demo img {
     background: url(/images/slider-prev.png) no-repeat center #fff;
     z-index: 1;
 }`
-
+```
 Then, you need to create your slider
-
+```html
 `<div id="demo">
     <a href="#" class="next"></a>
     <a href="#" class="prev"></a>
@@ -57,8 +63,9 @@ Then, you need to create your slider
         <li><img src="http://lorempixel.com/200/100/" border="0"></li>
     </ul>
 </div>`
-
+```
 ##Configuration
+```html
 `$(document).ready(function() {
     $('#demo').Slider({
         next_bt: '.next', // next buttom class
@@ -71,34 +78,35 @@ Then, you need to create your slider
         circle: false // Circle mode
     });
 });`
-
+```
 ###Demo 1
      Slider default
-
+```html
 ` $(document).ready(function(){
               $('#demo1').Slider();
             });`
 
 
 ![](https://www.img.in.th/images/2330e0f2943aaecb3531ee0dab341810.png)
-
+```
 ###Demo 2
 Slider gallary mode
+```html
 `  $(document).ready(function(){
               $('#demo2').Slider({type:'gallary'});
             });`
 
 ![](https://www.img.in.th/images/91a9001a57bc48491350013e8742423f.png)
-
+```
 ###Demo 3
     Slider circle mode 
-
+```html
 `$(document).ready(function(){
               $('#demo3').Slider({circle:true});
             });`
 
 ![](https://www.img.in.th/images/4a77f02834150dfc3d192b120811c533.png)
-
+```
 
 
 ## Reference
