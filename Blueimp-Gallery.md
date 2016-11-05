@@ -1,7 +1,7 @@
-# Description
+## Description
 blueimp Gallery is a touch-enabled, responsive and customizable image and video gallery, carousel and lightbox, optimized for both mobile and desktop web browsers.
 It features swipe, mouse and keyboard navigation, transition effects, slideshow functionality, fullscreen support and on-demand content loading and can be extended to display additional content types.
-# Setup
+## Setup
 **Lightbox setup**
 
 Copy the css, img and js directories to your website.
@@ -96,7 +96,7 @@ blueimp.Gallery(
 </script>
 ```
 
-# Using
+## Using
 
 ### Default options
 The following are the default options set by the core Gallery library:
@@ -805,7 +805,7 @@ blueimp.Gallery([
     }
 ]);
 ```
-# Example Screen
+## Example Screen
 
 Carousel image gallery
 <a data-flickr-embed="true" data-context="true"  href="https://www.flickr.com/photos/144370442@N02/29948810303/in/dateposted-public/" title="Screen Shot 2559-10-26 at 11.28.52 PM"><img src="https://c8.staticflickr.com/9/8616/29948810303_1d6ea8177f_b.jpg" width="751" height="426" alt="Screen Shot 2559-10-26 at 11.28.52 PM"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
@@ -816,7 +816,7 @@ Carousel video gallery
 Lightbox image gallery
 <a data-flickr-embed="true" data-context="true"  href="https://www.flickr.com/photos/144370442@N02/29950790564/in/dateposted-public/" title="Screen Shot 2559-10-26 at 11.29.27 PM"><img src="https://c5.staticflickr.com/6/5787/29950790564_9d3d8c8da4_b.jpg" width="752" height="751" alt="Screen Shot 2559-10-26 at 11.29.27 PM"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
-# Sample code
+## Sample code
 
 ```HTML
 <div id="blueimp-gallery-3038" class="blueimp-gallery blueimp-gallery-carousel blueimp-gallery-display blueimp-gallery-playing blueimp-gallery-controls" data-continuous="false" style="display: block;">
@@ -849,6 +849,6 @@ Lightbox image gallery
 ```
 [View example click here!!](http://2sxc.org/dnn-app-demos/en/Apps/blueimp-Gallery)
 
-# Reference 
+## Reference 
 - [blueimp Gallery](https://github.com/blueimp/Gallery/blob/master/README.md#desktop-browsers)
 - [blueimp Gallery App (v2) for DNN](http://2sxc.org/dnn-app-demos/en/Apps/blueimp-Gallery)
