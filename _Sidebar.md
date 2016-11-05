@@ -11,3 +11,4 @@
 - [PicTip](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/PicTip)
 - [CollagePlus](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/CollagePlus)
 - [jQuery fullsizable](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/jQuery-fullsizable)
+- [jQuery.BgSwitcher](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/jQuery.BgSwitcher)
