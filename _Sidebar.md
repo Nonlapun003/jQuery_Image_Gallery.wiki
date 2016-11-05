@@ -10,3 +10,4 @@
 - [Visual LightBox](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/Visual-LightBox)
 - [PicTip](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/PicTip)
 - [CollagePlus](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/CollagePlus)
+- [jQuery fullsizable](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/jQuery-fullsizable)
