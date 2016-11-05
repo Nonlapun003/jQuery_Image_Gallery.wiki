@@ -13,7 +13,7 @@ Click/tap on any image to see fullsizable in action. If you are on a touch devic
 ![](https://github.com/Nonlapun003/jQuery_Image_Gallery/blob/master/example-images/fullsize_2.png)
 ## Installation
 
-You can install jquery-fullsizable by using Bower.
+You can install jquery-fullsizable by using [ฺBower](https://bower.io/).
 
 bower install jquery-fullsizable
 
