@@ -57,58 +57,56 @@ Example with options:
 
 The packaged fullsizable.css stylesheet provides only the bare bones to make fullsizable work. Everything else (basically the look of the buttons) is up to you. The simple.html example contains a few styles to give you an idea:
 
-`#fullsized_go_prev, #fullsized_go_next, #fullsized_close, #fullsized_fullscreen {`
+```HTML
+#fullsized_go_prev, #fullsized_go_next, #fullsized_close, #fullsized_fullscreen {
  
-`position: absolute;`
+position: absolute;
  
- `top: 50%;`
+top: 50%;
   
-`display: block;`
+display: block;
  
- `width: 30px;`
+width: 30px;
  
- `height: 30px;`
+height: 30px;
  
- `background-color: red;`
+background-color: red;
 
-`}`
+}
 
-`#fullsized_go_prev {`
+#fullsized_go_prev {
 
-  `left: 25px;`
+  left: 25px;
 
-`}`
+}
 
-`#fullsized_go_next {`
+#fullsized_go_next {
 
-  `right: 25px;`
+  right: 25px;
 
-`}`
+}
 
-`#fullsized_close {`
+#fullsized_close {
+  top: 0;
+  right: 0;
+}
 
-  `top: 0;`
+#fullsized_fullscreen {
 
-  `right: 0;`
+ top: 0;
 
-`}`
+ right: 40px;
 
-`#fullsized_fullscreen {`
+background-color: green;
 
-  `top: 0;`
+}
 
-  `right: 40px;`
+:fullscreen #fullsized_fullscreen { background-color: blue; }
 
-  `background-color: green;`
+:-webkit-full-screen #fullsized_fullscreen { background-color: blue; }
 
-`}`
-
-`:fullscreen #fullsized_fullscreen { background-color: blue; }`
-
-`:-webkit-full-screen #fullsized_fullscreen { background-color: blue; }`
-
-`:-moz-full-screen #fullsized_fullscreen { background-color: blue; }`
-
+:-moz-full-screen #fullsized_fullscreen { background-color: blue; }
+```
 
 ### Included theme
 
@@ -123,14 +121,15 @@ By default, fullsizable checks the selector fullsizable() was called on in the b
 
 For this situation fullsizable includes the reloadOnOpen option. With this options set to true the selector will be run every time a user enters the fullsized view. Since this is true for the first opened image as well you should disable the preload option too to save the browser from doing the same work twice:
 
-`$('#gallery a').fullsizable({`
+```HTML
+$('#gallery a').fullsizable({
   
-`preload: false,`
+preload: false,
 
-  `reloadOnOpen: true`
+  reloadOnOpen: true
 
-`});`
-
+});
+```
 ### Adding touch events
 
 Because of the variety of mobile and touch devices and their quirks, fullsizable doesn't add it's own touch events. It would add too much code to the otherwise small library. Also if you are planning to make your page touch-ready, you've most likely included a touch-framework like Hammer.js already.
@@ -139,37 +138,39 @@ Use such a touch-framework in combination with the provided fullsizable triggers
 
 Here is an example for adding swipe events with TouchSwipe: (from themed_with_touch.html example)
 
-`$('a').fullsizable({`
+```HTML
+$('a').fullsizable({
  
- `detach_id: 'container'`
+detach_id: 'container'
 
-`});`
+});
 
-`$(document).on('fullsizable:opened', function(){`
+$(document).on('fullsizable:opened', function(){
   
-`$("#jquery-fullsizable").swipe({`
+$("#jquery-fullsizable").swipe({
 
-    `swipeLeft: function(){`
+    swipeLeft: function(){
 
-      `$(document).trigger('fullsizable:next')`
+      $(document).trigger('fullsizable:next')
 
-    `},`
+    },
 
-    `swipeRight: function(){`
+    swipeRight: function(){
 
-      `$(document).trigger('fullsizable:prev')`
+      $(document).trigger('fullsizable:prev')
 
-    `},`
+    },
 
-    `swipeUp: function(){`
+    swipeUp: function(){
 
-      `$(document).trigger('fullsizable:close')`
+      $(document).trigger('fullsizable:close')
 
-    `}`
+   }
 
-  `});`
+ });
 
-`});`
+});
+```
 
 ### Custom triggers and events
 
