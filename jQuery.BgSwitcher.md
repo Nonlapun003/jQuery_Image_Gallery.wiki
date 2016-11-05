@@ -18,30 +18,33 @@ bower install jquery background switcher
 
 ## Usage
 
-`<div class="box">`
+```HTML
+<div class="box">
   
-`<p>Lorem ipsum dolor sit amet.</p>`
+<p>Lorem ipsum dolor sit amet.</p>
 
-`</div>`
+</div>
 
-`$(".box").bgswitcher({`
+$(".box").bgswitcher({
 
-  `images: ["pic1.jpg", "pic2.jpg", "pic3.jpg"],`
+  images: ["pic1.jpg", "pic2.jpg", "pic3.jpg"],
 
-  `... Something Config ...`
+  ... Something Config ...
 
-`});`
+});
+```
 
 For example, if you want to disable the loop of switching:
 
-`$(".box").bgswitcher({`
+```HTML
+$(".box").bgswitcher({
   
-`images: ["pic1.jpg", "pic2.jpg", "pic3.jpg"],`
+images: ["pic1.jpg", "pic2.jpg", "pic3.jpg"],
 
-  `loop: false`
+  loop: false
 
-`});`
-
+});
+```
 ## Effect Types
 
 ### Built-In effect types
@@ -62,22 +65,24 @@ For example, if you want to disable the loop of switching:
 
 First, define effect with using the $.BgSwitcher.defineEffect().
 
-`$.BgSwitcher.defineEffect("extraSlide", function($el) {`
+```HTML
+$.BgSwitcher.defineEffect("extraSlide", function($el) {
 
-  `$el.animate({left: $el.width()}, this.config.duration, this.config.easing);`
+  $el.animate({left: $el.width()}, this.config.duration, this.config.easing);
 
-`});`
-
+});
+```
 Then, specify the effect name that you added.
 
-`$(".box").bgswitcher({`
+```HTML
+$(".box").bgswitcher({
   
-`images: ["pic1.jpg", "pic2.jpg", "pic3.jpg"],`
+images: ["pic1.jpg", "pic2.jpg", "pic3.jpg"],
 
-  `effect: "extraSlide"`
+  effect: "extraSlide"
 
-`});`
-
+});
+```
 
 ## Calling the Methods
 
@@ -89,17 +94,19 @@ Support the method calls like jQuery UI Widget.
 
  Example    for select with button:
 
-`var $el = $(".box").bgswitcher({`
+```HTML
+var $el = $(".box").bgswitcher({
   
-`images: ["foo.jpg", "bar.jpg", "baz.jpg"]`
+images: ["foo.jpg", "bar.jpg", "baz.jpg"]
 
-`});`
+});
 
-`$("button").on("click", function() {`
+$("button").on("click", function() {
   
-`$el.bgswitcher("select", 1); // bar.jpg`
+$el.bgswitcher("select", 1); // bar.jpg
 
-`});`
+});
+```
 
 ## Dependencies
 
