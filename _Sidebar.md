@@ -8,3 +8,5 @@
 - [PhotoJShop](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/PhotoJShop)
 - [Slider](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/Slider)
 - [Visual LightBox](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/Visual-LightBox)
+- [PicTip](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/PicTip)
+- [CollagePlus](https://github.com/Nonlapun003/jQuery_Image_Gallery/wiki/CollagePlus)
