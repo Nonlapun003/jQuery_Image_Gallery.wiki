@@ -119,7 +119,7 @@ Galleria must be initialized after your have loaded the JavaScript files. The co
 "You can Click here to go to Galleria Example":http://web.simmons.edu/~grovesd/comm244/notes/week13/galleria/galleria-demo.html
 
 *Sample code*
-<pre><code>﻿<!DOCTYPE html>
+<pre><code><pre><code>﻿<!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <title>galleria example</title>
@@ -143,6 +143,5 @@ Galleria must be initialized after your have loaded the JavaScript files. The co
             Galleria.run('#galleria');
         </script>
 </body>
-</html>
-</code></pre>
+</html></code></pre></code></pre>
 "Result of Sample code click here!!!!":http://www.javascriptoo.com/galleria/example
