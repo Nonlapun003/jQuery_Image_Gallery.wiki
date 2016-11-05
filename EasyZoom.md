@@ -1,9 +1,9 @@
 # EasyZoom, jQuery image zoom plugin
 
-# Description
+## Description
 EasyZoom is an elegant, highly optimised jQuery image zoom and panning plugin based on the original work by Alen Grakalic. EasyZoom supports touch-enabled devices and is easily customisable with CSS.
 
-# Setup
+## Setup
 **HTML**
 
 EasyZoom does not rely on a specific markup structure but it is important that the EasyZoom target element              (``<div class="easyzoom">``) only contains a link to the large image and the smaller image. Any other elements within the EasyZoom target must not affect its layout, E.G. elements that are positioned absolutely.
@@ -51,7 +51,7 @@ var $easyzoom = $('.easyzoom').easyZoom();
 var api = $easyzoom.data('easyZoom');
 ```
 
-#Using
+##Using
 
 Global options can be specified via the standard jQuery plugin interface or as data attributes on individual EasyZoom elements. Remember that camelCase options should be written as hyphen-separated attributes, for example the preventClicks option would be defined on the element with the data-prevent-clicks attribute.
 
@@ -75,7 +75,7 @@ Removes all events and elements created and attached by EasyZoom.
 
 Easily switch the standard and zoom image sources. To display retina images via the srcset attribute, use the optional srcset argument.
 
-#Example Code
+##Example Code
 
 ```HTML
 <!DOCTYPE html>
@@ -446,6 +446,6 @@ You can see example from this video
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30669487882/in/photolist-NJa9eQ" title="bandicam 2016-11-05 13-17-07-401"><img src="https://c3.staticflickr.com/6/5607/30669487882_8dc28278f3_b.jpg" width="1024" height="578" alt="bandicam 2016-11-05 13-17-07-401"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
-# Reference 
+## Reference 
 - [EasyZoom](https://i-like-robots.github.io/EasyZoom/)
 - [EasyZoom, jQuery image zoom plugin](https://github.com/i-like-robots/EasyZoom)
