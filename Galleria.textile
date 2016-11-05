@@ -5,15 +5,32 @@ Now that we have an HTML template and jQuery in place, it's time to install Gall
 2.	Extract the galleria.zip file and place the "galleria" directory where you have your HTML files.
 3.	Add the following code beneath the jQuery script tag we added earlier:
 
-             !https://www.img.in.th/images/5ca57017cdbd1527d3cc11bf49c591c8.md.png!
+<pre><code><script src="galleria/galleria-1.4.5.min.js"></script></code></pre>
 
 To make sure Galleria works properly add the following code inside the tag:
 
-!https://www.img.in.th/images/2983eba185126a75b96832b7473f55a7.png!
+<pre><code><script>
+(function() { 
+    if (Galleria) { $("body").text('Galleria works') }
+}());
+</script></code></pre>
 
 The HTML file should look something like
 
-!https://www.img.in.th/images/9d4b7b8cfbae27cb8956f606de7595ae.png!
+<pre><code><!doctype html>
+<html>
+    <head>
+        <script src="http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.js"></script>
+        <script src="galleria/galleria-1.4.5.min.js"></script>
+    </head>
+    <body>
+        <script>
+	(function() { 
+            if (Galleria) { $("body").text('Galleria works') }
+	}());
+        </script>
+    </body>
+</html></code></pre>
 
 *How to Use Galleria*
 Galleria is a jQuery plugin that creates an image gallery. This gallery includes thumbnails and allows you to cycle through the photos.
