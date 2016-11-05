@@ -2,7 +2,7 @@
 
 Switch the background image with using effect.
 
-Installation
+## Installation
 
 You can install jquery-fullsizable by using ฺ[Bower](https://bower.io/).
 
