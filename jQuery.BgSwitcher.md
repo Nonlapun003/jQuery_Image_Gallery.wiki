@@ -126,3 +126,10 @@ You can testing in two ways:
    -Command Line Testing with the PhantomJS
 
    -phantomjs lib/mocha-phantomjs/lib/mocha-phantomjs.coffee test/index.html
+
+
+## Reference
+
+[BgSwitch Gallery](http://rewish.github.io/jquery-bgswitcher/)
+
+[BgSwitch Demo](https://github.com/rewish/jquery-bgswitcher/blob/master/README.md)
