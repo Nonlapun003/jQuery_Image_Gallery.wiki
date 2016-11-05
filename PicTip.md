@@ -4,7 +4,7 @@ jQuery PicTip is a plugin that adds handy tooltips to your images, slideshows, s
 
 ![](https://github.com/Nonlapun003/jQuery_Image_Gallery/blob/master/example-images/pictip_1.png)
 
-# Features
+## Features
 
 * Easy configuration and customization
 * Easy integration with slideshows, sliders, 360 views, and more
@@ -18,7 +18,7 @@ jQuery PicTip is a plugin that adds handy tooltips to your images, slideshows, s
 * Responsive-friendly
 * Very small (just 4kb minified)
 
-# Getting Started
+## Getting Started
 
 * Include the jQuery library and the PicTip plugin on your page. It can also be installed using
 
