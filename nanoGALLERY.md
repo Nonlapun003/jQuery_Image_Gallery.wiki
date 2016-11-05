@@ -132,6 +132,23 @@ Use the items parameter to set the list of images.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30155305864/in/dateposted-public/" title="Screenshot (45)"><img src="https://c1.staticflickr.com/6/5538/30155305864_87f7a84516_b.jpg" width="1024" height="505" alt="Screenshot (45)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
+<div id="nanoGallery"></div>
+
+jQuery("#nanoGallery").nanoGallery({
+  kind: 'flickr',
+  userID: '51035555243@N01',
+  thumbnailWidth: 100,
+  thumbnailHeight: 100,
+  thumbnailLabel: {
+    display: true,
+    position: 'overImageOnBottom'
+  },
+  thumbnailDisplayInterval:10,
+  thumbnailDisplayTransition:true,
+  paginationMaxLinesPerPage:5,
+  thumbnailHoverEffect:[{'name':'slideUp','duration':300},{'name':'borderLighter'}]
+});
+
 ###Reference
 
 [nanoGALLERY](http://nanogallery.brisbois.fr)
