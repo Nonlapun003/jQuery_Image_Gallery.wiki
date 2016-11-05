@@ -76,6 +76,16 @@ Removes all events and elements created and attached by EasyZoom.
 Easily switch the standard and zoom image sources. To display retina images via the srcset attribute, use the optional srcset argument.
 
 ##Example
+When you want to zoom  the image. You can use your mouse cursor or finger to zoom and pan the images below.
+**Before you use your mouse cursor or finger to zoom and pan the images.**
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30155160414/in/dateposted-public/lightbox/" title="Screenshot (38)"><img src="https://c7.staticflickr.com/6/5498/30155160414_294970671e_b.jpg" width="687" height="419" alt="Screenshot (38)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+**After you use your mouse cursor or finger to zoom and pan the images.**
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30786970985/in/dateposted-public/" title="Screenshot (44)"><img src="https://c2.staticflickr.com/6/5777/30786970985_f89ce94215_b.jpg" width="672" height="410" alt="Screenshot (44)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+
 You can see example from this video
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30669487882/in/photolist-NJa9eQ" title="bandicam 2016-11-05 13-17-07-401"><img src="https://c3.staticflickr.com/6/5607/30669487882_8dc28278f3_b.jpg" width="1024" height="578" alt="bandicam 2016-11-05 13-17-07-401"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
