@@ -82,7 +82,7 @@ And add some ``<A>`` elements to this container. Each element points to one imag
 
 **Initialize the script:**
 
-```HTML
+```Javascript
   $(document).ready(function () {
       $("#nanoGallery3").nanoGallery({
           itemsBaseURL:'http://brisbois.fr/nanogallery/demonstration/'
@@ -90,23 +90,21 @@ And add some ``<A>`` elements to this container. Each element points to one imag
   });
 ```
 
+**API**
 
-API
 Define the list of images using API
 
-Set up your HTML:
+  **Set up your HTML:**
 
-Put a <DIV> element in the <BODY> of your HTML page where you want the gallery to be displayed.
+Put a ``<DIV>`` element in the ``<BODY>`` of your HTML page where you want the gallery to be displayed.
 
 
-  <div id="nanoGallery4"></div>
+  ``<div id="nanoGallery4"></div>``
         
-
-Initialize the script:
+  **Initialize the script:**
 
 Use the items parameter to set the list of images.
-
-
+```Javascript
   $(document).ready(function () {
     $("#nanoGallery4").nanoGallery({
         thumbnailWidth:100,thumbnailHeight:100,
@@ -129,4 +127,12 @@ Use the items parameter to set the list of images.
         ]
     });
   });
-       
+  ```
+##Example
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30155305864/in/dateposted-public/" title="Screenshot (45)"><img src="https://c1.staticflickr.com/6/5538/30155305864_87f7a84516_b.jpg" width="1024" height="505" alt="Screenshot (45)"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+
+###Reference
+
+[nanoGALLERY](http://nanogallery.brisbois.fr)
+     
