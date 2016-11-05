@@ -75,13 +75,12 @@ Removes all events and elements created and attached by EasyZoom.
 
 Easily switch the standard and zoom image sources. To display retina images via the srcset attribute, use the optional srcset argument.
 
-#Example
+##Example
+You can see example from this video
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30669487882/in/photolist-NJa9eQ" title="bandicam 2016-11-05 13-17-07-401"><img src="https://c3.staticflickr.com/6/5607/30669487882_8dc28278f3_b.jpg" width="1024" height="578" alt="bandicam 2016-11-05 13-17-07-401"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
+## Reference 
+- [EasyZoom](https://i-like-robots.github.io/EasyZoom/)
+- [EasyZoom, jQuery image zoom plugin](https://github.com/i-like-robots/EasyZoom)
 
-<div class="easyzoom easyzoom--overlay is-ready">
-	<a href="https://github.com/Nonlapun003/jQuery_Image_Gallery/blob/master/example-images/1_standard.jpg">
-	<img src="example-images/1_standard.jpg" alt="" width="640" height="360">
-	</a>
-</div>
