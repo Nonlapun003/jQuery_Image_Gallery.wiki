@@ -120,7 +120,7 @@ Galleria must be initialized after your have loaded the JavaScript files. The co
 
 *Sample code*
 
-"Result of Sample code click here!!!!":http://www.javascriptoo.com/galleria/example
+"Sample code click here!!!!":http://www.javascriptoo.com/galleria
 
 Reference
 "Galleria":http://web.simmons.edu/~grovesd/comm244/notes/week13/galleria/galleria
