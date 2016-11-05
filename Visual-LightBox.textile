@@ -3,7 +3,7 @@
 1) Create your gallery in VisualLightBox and publish it on a local drive in any test folder.
 2) Open index.html file from the saved folder in any text editor (you'll find 'engine' and 'data' folders in this saved folder also).
 3) Copy code for the HEAD section and paste it inside the HEAD section of you own webpage, for example:
-
+```html
 <pre><code><head>
 ...
 <!-- Start VisualLightBox.com HEAD section -->
@@ -14,8 +14,9 @@
 <!-- End VisualLightBox.com HEAD section -->
 ...
 </head></code></pre>
+```
 4) Copy code for the BODY section and paste it inside the Body section of you own web page in the place where you want to have a gallery, for example:
-
+```html
 <pre><code><body>
 ...
 <div align="center">
@@ -30,6 +31,7 @@
 </div>
 ...
 </body</code></pre>
+```
 5) Notice. you should copy 'data' folder with images and thumbnails and 'engine' folder with .css and .js files into the same folder with your own webpage.
 
 
@@ -107,6 +109,7 @@ Visual LightBox generates a special code. You can paste it in any place on your 
 "Click here to see Demo":http://visuallightbox.com/responsive-lightbox-turquoise-demo.html
 
 *Sample code*
+```html
 <pre><code><head>
 ...
 <!-- Start VisualLightBox.com HEAD section -->
@@ -131,6 +134,5 @@ Visual LightBox generates a special code. You can paste it in any place on your 
 </div>
 ...
 </body></code></pre>
-
-
+```
 
