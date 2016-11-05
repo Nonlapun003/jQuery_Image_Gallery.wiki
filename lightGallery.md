@@ -49,12 +49,13 @@ You can also directly download lightgallery from github.
 ##Include CSS and Javascript files
 
       First of all add lightgallery.css in the <head> of the document.
+```html
    <head>
         <link type="text/css" rel="stylesheet" href="css/lightGallery.css" /> 
    </head>
-
+```
      Then include jQuery and lightgallery.min.js into your document. If you want to include any lightgallery plugin you can include it after lightgallery.min.js.
-
+```html
 <body>
     ....
 
@@ -70,20 +71,20 @@ You can also directly download lightgallery from github.
     <script src="js/lg-thumbnail.min.js"></script>
     <script src="js/lg-fullscreen.min.js"></script>
 </body>  
-
+```
 
      lightGallery also supports AMD, CommonJS and ES6 modules. When you use AMD make sure that lightgallery.js is loaded before lightgallery modules.
-
+```html
 `require(['./lightgallery.js'], function() {
     require(["./lg-zoom.js", "./lg-thumbnail.js"], function(){
         $("#lightgallery").lightGallery(); 
     });
 });`
-
+```
 ##The markup
 
      lightgallery does not force you to use any kind of markup. you can use whatever markup you want. But i suggest you to use the following markup. Here you can find the detailed examples of deferent kind of markups.
-
+```html
 `<div id="lightgallery">
   <a href="img/img1.jpg">
       <img src="img/thumb1.jpg" />
@@ -93,15 +94,17 @@ You can also directly download lightgallery from github.
   </a>
   ...
 </div>`
-
+```
 ##Call the plugin
 
 Finally you need to initiate the gallery by adding the following code.
+```js
 `<script type="text/javascript">
     $(document).ready(function() {
         $("#lightgallery").lightGallery(); 
     });
 </script>`
+```
 
 ##Gallery with animated thumbnails
        Lightgallery allows you to create animated thumbnails for your gallery with the help of thumbnail plugin. It supports touch swipe navigation on touchscreen devices as well as mouse drag for desktops. It also allows users to navigate between thumbnails via swipe of their fingers or mouse drag.
@@ -114,7 +117,7 @@ Finally you need to initiate the gallery by adding the following code.
 Lightgallery require the thumbnail plugin to be included in your document.
 
 ##HTML structure
-
+```html
 `<div id="aniimated-thumbnials">
   <a href="img/img1.jpg">
     <img src="img/thumb1.jpg" />
@@ -124,12 +127,13 @@ Lightgallery require the thumbnail plugin to be included in your document.
   </a>
   ...
 </div>`
-
+```
 ##Javascript
+```js
 `$('#aniimated-thumbnials').lightGallery({
     thumbnail:true
 }); `
-
+```
 ##Gallery without animated thumbnails
 
 ![](https://www.img.in.th/images/bf8c90ec0e9ddcde5c61d9aafb70eb9f.png)
@@ -141,6 +145,7 @@ Lightgallery require the thumbnail plugin to be included in your document.
     Lightgallery require the thumbnail plugin to be included in your document.
 
 ##HTML structure
+```html
 `<div id="aniimated-thumbnials">
   <a href="img/img1.jpg">
     <img src="img/thumb1.jpg" />
@@ -150,14 +155,15 @@ Lightgallery require the thumbnail plugin to be included in your document.
   </a>
   ...
 </div>`
-
+```
 ##Javascript
+```js
 `$('#aniimated-thumbnials').lightGallery({
     thumbnail:true,
     animateThumb: false,
     showThumbByDefault: false
 }); `
-
+```
 ## Reference 
 - [light Gallery](http://sachinchoolur.github.io/lightGallery/demos/)
 - [light Demo](https://github.com/sachinchoolur/lightGallery#download-from-github)
