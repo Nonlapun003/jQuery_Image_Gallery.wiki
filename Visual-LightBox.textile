@@ -107,9 +107,30 @@ Visual LightBox generates a special code. You can paste it in any place on your 
 "Click here to see Demo":http://visuallightbox.com/responsive-lightbox-turquoise-demo.html
 
 *Sample code*
-!https://www.img.in.th/images/7a2562f4bbe92f19095dd774469dff2b.png!
-
-!https://www.img.in.th/images/d76b248694e3f98e42c8bf38ba4620de.png!
+<pre><code><head>
+...
+<!-- Start VisualLightBox.com HEAD section -->
+<link rel="stylesheet" href="engine/css/vlightbox1.css" type="text/css" />
+<link rel="stylesheet" href="engine/css/visuallightbox.css" type="text/css" media="screen" />
+<script src="engine/js/jquery.min.js" type="text/javascript"></script>
+<script src="engine/js/visuallightbox.js" type="text/javascript"></script>
+<script src="engine/js/vlbdata.js" type="text/javascript"></script>
+<!-- End VisualLightBox.com HEAD section -->
+...
+</head></code></pre>
+<pre><code><body>
+...
+<div align="center">
+<!-- Start VisualLightBox.com BODY section id=1 -->
+<div id="vlightbox1">
+<a class="vlightbox1" href="data/images1/2.jpg" title="2"><img src="data/thumbnails1/2.jpg" alt="2"/></a>
+<a class="vlightbox1" href="data/images1/3.jpg" title="3"><img src="data/thumbnails1/3.jpg" alt="3"/>
+</a><a class="vlb" style="display:none" href="http://visuallightbox.com">Photo Gallery Creator by VisualLightBox.com v4.8.</a>
+</div>
+<!-- End VisualLightBox.com BODY section -->
+</div>
+...
+</body></code></pre>
 
 
 
