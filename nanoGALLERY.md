@@ -134,7 +134,7 @@ Use the items parameter to set the list of images.
 
 <div id="nanoGallery"></div>
 
-jQuery("#nanoGallery").nanoGallery({
+<jQuery("#nanoGallery").nanoGallery({
   kind: 'flickr',
   userID: '51035555243@N01',
   thumbnailWidth: 100,
@@ -147,7 +147,7 @@ jQuery("#nanoGallery").nanoGallery({
   thumbnailDisplayTransition:true,
   paginationMaxLinesPerPage:5,
   thumbnailHoverEffect:[{'name':'slideUp','duration':300},{'name':'borderLighter'}]
-});
+});>
 
 ###Reference
 
