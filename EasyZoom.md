@@ -75,6 +75,6 @@ Removes all events and elements created and attached by EasyZoom.
 
 Easily switch the standard and zoom image sources. To display retina images via the srcset attribute, use the optional srcset argument.
 
-#####Example
+#Example
 
-////test///
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/148838027@N06/30669487882/in/photolist-NJa9eQ" title="bandicam 2016-11-05 13-17-07-401"><img src="https://c3.staticflickr.com/6/5607/30669487882_8dc28278f3_b.jpg" width="1024" height="578" alt="bandicam 2016-11-05 13-17-07-401"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
