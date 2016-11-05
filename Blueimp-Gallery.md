@@ -96,7 +96,7 @@ blueimp.Gallery(
 </script>
 ```
 
-## Using Blueimp gallery (Options)
+## Using
 
 ### Default options
 The following are the default options set by the core Gallery library:
