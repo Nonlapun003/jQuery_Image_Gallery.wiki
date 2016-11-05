@@ -26,10 +26,12 @@ Use with default settings:
 
 Example with options:
 
-`$('a.fullsizable').fullsizable({`
-  `detach_id: 'wrapper',`
-  `clickBehaviour: 'next'`
-`});`
+```HTML
+$('a.fullsizable').fullsizable({
+  detach_id: 'wrapper',
+  clickBehaviour: 'next'
+});
+```
 
 
 ## Options
