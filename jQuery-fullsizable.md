@@ -186,6 +186,6 @@ Triggers: fullsizable:open, fullsizable:close, fullsizable:next, fullsizable:pre
 
 ## Reference
 
-[Fullsize Gallery](https://github.com/MSchmidt/jquery-fullsizable/blob/master/README.md)
+[Fullsize Gallery](http://mschmidt.github.io/jquery-fullsizable/) 
 
-[Fullsize Demo](http://mschmidt.github.io/jquery-fullsizable/)
+[Fullsize Demo](https://github.com/MSchmidt/jquery-fullsizable/blob/master/README.md)
